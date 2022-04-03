@@ -1,1 +1,15 @@
 Welcome to the skellig-core wiki!
+
+1. [Quick setup](https://github.com/skellig-framework/skellig-core/wiki/1.-Quick-setup)
+2. [General syntax](https://github.com/skellig-framework/skellig-core/wiki/2.-General-syntax)
+3. [Testing HTTP requests](https://github.com/skellig-framework/skellig-core/wiki/3.-Testing-http-requests)
+4. [Testing data in database tables](https://github.com/skellig-framework/skellig-core/wiki/4.-Testing-data-in-database-tables)
+5. [Writing tests to send and verify messages using different transport protocols](https://github.com/skellig-framework/skellig-core/wiki/5.-Writing-tests-to-send-and-verify-messages-using-different-transport-protocols)
+6. [Execute and validate response from remote unix shell commands](https://github.com/skellig-framework/skellig-core/wiki/6.-Execute-and-validate-response-from-remote-unix-shell-commands)
+7. [Understanding your test report](https://github.com/skellig-framework/skellig-core/wiki/7.-Understanding-your-test-report)
+8. [Performance testing and metrics](https://github.com/skellig-framework/skellig-core/wiki/8.-Performance-testing-and-metrics)
+9. [Writing custom test steps in Kotlin or Java](https://github.com/skellig-framework/skellig-core/wiki/9.-Writing-custom-test-steps-in-Kotlin-or-Java)
+10. [Making custom features for data to use in Skellig Test Step files](https://github.com/skellig-framework/skellig-core/wiki/10.-Making-custom-features-for-data-to-use-in-Skellig-Test-Step-files)
+11. [Built in test value converters](https://github.com/skellig-framework/skellig-core/wiki/11.-Built-in-test-value-converters)
+12. [Built in data extractors](https://github.com/skellig-framework/skellig-core/wiki/12.-Built-in-data-extractors)
+13. [Assert result of a test step](https://github.com/skellig-framework/skellig-core/wiki/13.-Assert-result-of-a-test-step)
