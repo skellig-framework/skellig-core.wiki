@@ -9,7 +9,7 @@ Welcome to the skellig-core wiki!
 7. [Understanding your test report](https://github.com/skellig-framework/skellig-core/wiki/7.-Understanding-your-test-report)
 8. [Performance testing and metrics](https://github.com/skellig-framework/skellig-core/wiki/8.-Performance-testing-and-metrics)
 9. [Writing custom test steps in Kotlin or Java](https://github.com/skellig-framework/skellig-core/wiki/9.-Writing-custom-test-steps-in-Kotlin-or-Java)
-10. [Making custom features for data to use in Skellig Test Step files](https://github.com/skellig-framework/skellig-core/wiki/10.-Making-custom-features-for-data-to-use-in-Skellig-Test-Step-files)
+10. [Add custom functions and use them in Skellig Test Step files](https://github.com/skellig-framework/skellig-core/wiki/10.-Making-custom-features-for-data-to-use-in-Skellig-Test-Step-files)
 11. [Built in test value converters](https://github.com/skellig-framework/skellig-core/wiki/11.-Built-in-test-value-converters)
 12. [Built in data extractors](https://github.com/skellig-framework/skellig-core/wiki/12.-Built-in-data-extractors)
 13. [Assert result of a test step](https://github.com/skellig-framework/skellig-core/wiki/13.-Assert-result-of-a-test-step)
